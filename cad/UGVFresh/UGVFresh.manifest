@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "UGV project",
+  "description": "Fresh UGV design development session, independent of earlier work",
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "mac"
+}

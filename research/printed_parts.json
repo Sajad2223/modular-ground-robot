@@ -1,0 +1,292 @@
+{
+  "date": "2026-10-01",
+  "source": "verification/assembly_inspection.json",
+  "parts": [
+    {
+      "id": "101",
+      "description": "Drive core ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "101.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "101 support beneath raised internal web; exact slicer-generated supports required",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "102",
+      "description": "Drive tire TPU95A HF",
+      "material_grade": "Bambu TPU95A HF",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "102.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "103",
+      "description": "Removable drive flange ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "103.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "111",
+      "description": "Caster core ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 2,
+      "filename": "111.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "112",
+      "description": "Caster tire TPU95A HF",
+      "material_grade": "Bambu TPU95A HF",
+      "quantity_A": 1,
+      "quantity_B": 2,
+      "filename": "112.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "113",
+      "description": "Caster removable flange ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 2,
+      "filename": "113.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "121",
+      "description": "Modular payload deck ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 4,
+      "quantity_B": 4,
+      "filename": "121.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "124",
+      "description": "Battery cradle half ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "124.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "125",
+      "description": "Removable battery end stop ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "125.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "131",
+      "description": "Raspberry Pi 5 carrier ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "131.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "133",
+      "description": "Adjustable ESP32 carrier ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "133.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "134",
+      "description": "ESP32 insulating support ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 2,
+      "quantity_B": 2,
+      "filename": "134.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "135",
+      "description": "IMU and sensor adapter ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "135.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "136",
+      "description": "Service power tray ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "136.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "137",
+      "description": "Vented power bay cover ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "137.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "138",
+      "description": "Camera interface plate ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "138.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "139",
+      "description": "OAK-D Lite VESA back bracket ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "139.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "139 horizontal M4 holes bridge; inspect actual toolpaths and fit sample",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "141",
+      "description": "Bumper half TPU95A HF",
+      "material_grade": "Bambu TPU95A HF",
+      "quantity_A": 4,
+      "quantity_B": 4,
+      "filename": "141.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "143",
+      "description": "Through-bolted cable tie saddle ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 4,
+      "quantity_B": 4,
+      "filename": "143.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Updated after removal of two left cable clips; confirm final native counts"
+    },
+    {
+      "id": "144",
+      "description": "Raised regeneration clamp tray ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "144.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "151",
+      "description": "GNSS mast base ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "151.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "152",
+      "description": "UWB mast shelf ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "152.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "153",
+      "description": "Emergency stop yellow legend bezel ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "153.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "154",
+      "description": "GNSS antenna top plate ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "154.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "155",
+      "description": "GNSS receiver strap carrier ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 1,
+      "filename": "155.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    },
+    {
+      "id": "161",
+      "description": "Caster mounting spacer ABS",
+      "material_grade": "Bambu ABS",
+      "quantity_A": 1,
+      "quantity_B": 2,
+      "filename": "161.stl",
+      "print_orientation": "Local XY bottom on plate; translate minimumZ to0; wheel axis vertical",
+      "supports": "No supports expected; final slicer inspection governs",
+      "status": "Native A occurrence count from current inspection; final source/export hashes and B count must be confirmed"
+    }
+  ]
+}
